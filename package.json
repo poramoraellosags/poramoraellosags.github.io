@@ -1,0 +1,7 @@
+{
+  "name": "catalogo-paae",
+  "private": true,
+  "type": "module",
+  "scripts": { "generar": "node scripts/generar.mjs" },
+  "dependencies": { "sharp": "^0.34.0" }
+}
