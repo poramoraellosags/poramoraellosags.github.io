@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<title>Adopta en Aguascalientes</title>
+<!--META-->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Conoce a los perritos y gatitos en adopción de Por Amor a Ellos Ags y envía tu solicitud en línea.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Nunito:wght@400;600;800;900&display=swap">
+<style>
+:root{--rojo:#d71920;--vino:#a80f16;--tinta:#1f1a1a;--gris:#665b59;--rosa:#ffb9c5;--rosita:#ffd3db;--crema:#fdf4e8;--cielo:#c3dcf0;--durazno:#fbdcc6;--r:24px;--titulo:"Bricolage Grotesque","Trebuchet MS",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;padding:clamp(10px,2.6vw,36px);color-scheme:light;background:var(--rojo);color:var(--tinta);font:400 17px/1.5 Nunito,"Trebuchet MS",sans-serif;overflow-x:clip}
+.hoja{max-width:1240px;margin:auto;background:var(--crema);border-radius:clamp(22px,3vw,36px);padding:clamp(12px,2vw,26px);display:grid;gap:clamp(12px,1.6vw,20px)}
+h1,h2,h3{font-family:var(--titulo);font-weight:800;letter-spacing:-.02em;line-height:1.04;margin:0;color:var(--rojo);text-wrap:balance}
+h2{font-size:clamp(34px,4vw,48px)}
+p{margin:0}img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border:2px solid var(--rojo);border-radius:99px;background:var(--rojo);color:#fff;font:800 17px/1.2 Nunito,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.boton:hover{background:var(--vino);border-color:var(--vino)}
+.linea{background:none;color:var(--vino)}.linea:hover{background:var(--rojo);border-color:var(--rojo);color:#fff}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<style>
+header{display:flex;align-items:center;gap:12px;padding:0 8px}
+header img{width:72px}header strong{font:800 20px/1.05 var(--titulo);color:var(--tinta)}
+header nav{margin-left:auto;display:flex;gap:4px}
+header nav a{padding:12px 14px;font-weight:800;text-decoration:none;border-radius:99px}header nav a:hover{background:var(--rosita)}
+@media(max-width:620px){header nav a:first-child{display:none}header strong{font-size:18px}header img{width:60px}}
+</style>
+<header>
+  <img src="logo.png" alt="Logotipo de Por Amor a Ellos Ags" width="308" height="294">
+  <strong>Por Amor<br>a Ellos Ags</strong>
+  <nav aria-label="Principal"><a href="#adoptables">Adoptables</a><a href="#como-adoptar">Cómo adoptar</a></nav>
+</header>
+
+<style>
+.portada{position:relative;display:flex;align-items:center;min-height:min(600px,78vh);border-radius:var(--r);overflow:hidden;background:#e6bfb1}
+.portada img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 60%}
+.portada::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#f8d8cde0,#f8d8cd99 38%,#f8d8cd00 58%)}
+.portada .txt{z-index:1;position:relative;width:52%;padding:clamp(28px,4.4vw,60px)}
+.portada h1{font-size:clamp(40px,4.9vw,64px);color:var(--vino)}
+.portada p{font-size:clamp(18px,1.6vw,21px);font-weight:600;margin:18px 0 28px;max-width:32ch}
+@media(max-width:720px){.portada::after{background:linear-gradient(#f8d8cde0,#f8d8cd99 40%,#f8d8cd00 56%)}.portada{aspect-ratio:1300/2560;max-height:none;min-height:0;align-items:flex-start}.portada img{object-position:50% 100%}.portada .txt{width:100%;padding:28px 24px}.portada h1{font-size:clamp(33px,10vw,60px)}.portada p{margin:12px 0 18px}}
+</style>
+<section class="portada">
+  <picture><source media="(max-width:720px)" srcset="portada-movil.jpg"><img src="portada-ancha.jpg" alt="Un perro mestizo color caramelo y un gato atigrado, sentados juntos"></picture>
+  <div class="txt">
+    <h1>Hay alguien esperándote en Aguascalientes</h1>
+    <p>Conoce a los perritos y gatitos rescatados que buscan familia y envía tu solicitud en línea.</p>
+    <a class="boton" href="#adoptables">Ver quién busca hogar</a>
+  </div>
+</section>
+
+<style>
+#adoptables{padding:clamp(18px,2.6vw,34px) 8px 10px}
+.cabeza{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+.filtros{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.especies{display:flex;border:2px solid var(--rojo);border-radius:99px;overflow:hidden}
+.especies button{min-height:44px;padding:8px 16px;border:0;background:none;color:var(--vino);font:800 16px Nunito,sans-serif;cursor:pointer}
+.especies button[aria-pressed=true]{background:var(--rojo);color:#fff}
+.especies button:focus-visible{outline-offset:-5px}
+.filtros label{font-weight:600;font-size:14px;color:var(--gris)}
+.filtros select{display:block;min-height:48px;padding:8px 36px 8px 14px;border:2px solid #ecd9cb;border-radius:14px;color:var(--tinta);font:600 16px Nunito,sans-serif;appearance:none;background:#fffaf3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23d71920' stroke-width='2.5'/%3E%3C/svg%3E") no-repeat right 13px center}
+.filtros select:hover{border-color:var(--rojo)}
+.cuenta{color:var(--gris);margin:14px 0 18px}
+.limpiar{border:0;background:none;padding:10px 4px;font:800 16px Nunito,sans-serif;color:var(--vino);text-decoration:underline;cursor:pointer}
+#lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:28px 18px;list-style:none;margin:0;padding:0}
+#lista a:not(.boton){display:block;text-decoration:none}
+#lista .foto{aspect-ratio:1/1.04;overflow:hidden;border-radius:20px 20px 0 0;background:var(--rosita)}
+#lista img{width:100%;height:100%;object-fit:cover}
+.correa{height:13px;background:var(--rojo);position:relative}
+.correa::after{content:"";position:absolute;inset:2px 0;border-block:1.5px dashed #ffffff94}
+.placa{position:relative;display:inline-block;max-width:calc(100% - 14px);margin:11px 0 0 14px;background:#fffaf3;border:2px solid var(--rojo);border-radius:14px;padding:7px 14px 6px;font-size:22px;overflow-wrap:anywhere;transform-origin:50% -10px;transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
+.placa::before{content:"";position:absolute;left:50%;top:-18px;width:18px;height:18px;margin-left:-9px;border:3px solid var(--tinta);border-radius:50%}
+#lista a:hover .placa,#lista a:focus-visible .placa{transform:rotate(-6deg)}
+#lista p{margin:8px 0 0 14px;font-size:16px;line-height:1.35}#lista .conv{color:var(--gris);margin-top:3px;font-size:15px}
+.general{margin-top:34px;border-radius:20px;background:var(--durazno);padding:22px clamp(20px,3vw,34px);display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+.general h3{font-size:26px;margin-bottom:4px}
+.vacio{padding:0 0 26px}.vacio h3{font-size:27px;margin-bottom:6px}
+@media(max-width:560px){#lista{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.placa{font-size:18px;margin-left:6px;padding:6px 10px 5px}#lista p{margin-left:6px;font-size:15px}#lista .conv{font-size:14px}#adoptables{padding-inline:4px}}
+</style>
+<section id="adoptables">
+  <div class="cabeza">
+    <h2>Buscan familia</h2>
+    <div class="filtros">
+      <div class="especies" role="group" aria-label="Especie" id="especies"></div>
+      <label>Talla<select id="talla"><option value="">Todas</option><option>Chica</option><option>Mediana</option><option>Grande</option></select></label>
+      <label>Etapa<select id="etapa"><option value="">Todas</option><option>Cachorro</option><option>Joven</option><option>Adulto</option><option>Abuelito</option></select></label>
+      <label>Que conviva con<select id="convive"><option value="">Cualquiera</option><option value="Perros">Perros</option><option value="Gatos">Gatos</option><option value="Niños">Niños</option></select></label>
+    </div>
+  </div>
+  <p class="cuenta"><span id="cuenta" aria-live="polite">Cargando adoptables…</span> <button class="limpiar" id="limpiar" hidden>Quitar filtros</button></p>
+  <div id="vacio"></div>
+  <ul id="lista"></ul>
+  <div class="general"><div><h3>¿Aún no te decides?</h3><p>Cuéntanos qué buscas y te proponemos a alguien.</p></div><a class="boton linea" target="_blank" rel="noopener" href="https://tally.so/r/VpVD4y">Llenar solicitud general</a></div>
+<!--NOTA-->
+</section>
+
+<style>
+.pasos{background:var(--cielo);border-radius:var(--r);padding:clamp(28px,4vw,52px)}
+.pasos ol{list-style:none;margin:46px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:p}
+.pasos li{counter-increment:p;padding:34px 22px 0 0;border-top:12px solid var(--rojo);position:relative}
+.pasos li::before{content:counter(p);position:absolute;top:-29px;left:0;width:44px;height:44px;border-radius:50%;background:var(--crema);border:3px solid var(--rojo);color:var(--rojo);display:grid;place-items:center;font:800 21px/1 var(--titulo)}
+.pasos h3{font-size:25px;margin-bottom:8px}
+.req{margin-top:36px;display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+.req p{max-width:60ch}
+@media(max-width:860px){.pasos ol{grid-template-columns:minmax(0,1fr);margin-top:30px}.pasos li{border-top:0;border-left:12px solid var(--rojo);padding:4px 0 32px 38px;margin-left:16px}.pasos li:last-child{padding-bottom:4px}.pasos li::before{top:-4px;left:-28px}}
+</style>
+<section class="pasos" id="como-adoptar">
+  <h2>Cómo adoptar</h2>
+  <ol>
+    <li><h3>Elige a tu compañero</h3><p>Revisa su ficha: edad, talla, energía y con quién convive bien.</p></li>
+    <li><h3>Envía tu solicitud</h3><p>Cuéntanos de tu hogar, tu familia y tu experiencia con animales.</p></li>
+    <li><h3>Platica con nosotros</h3><p>Te contactamos para una entrevista y resolver tus dudas.</p></li>
+    <li><h3>Recíbelo en casa</h3><p>Firmas la carta de adopción, lo entregamos en tu domicilio y damos seguimiento durante un año.</p></li>
+  </ol>
+  <div class="req">
+    <p><strong>Antes de empezar:</strong> el trámite debe hacerlo un adulto mayor de 25 años. Más adelante pediremos copia de INE, comprobante de domicilio y ubicación.</p>
+    <a class="boton" href="#adoptables">Ver adoptables</a>
+  </div>
+</section>
+
+<style>
+footer{background:#000;color:#fff;border-radius:var(--r);padding:clamp(28px,4vw,52px);display:flex;flex-wrap:wrap;gap:30px 60px;justify-content:space-between}
+footer h2{color:#fff;font-size:clamp(30px,3.4vw,42px);margin-bottom:10px}
+footer .redes{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+footer .redes a{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#fff;color:#000}footer .redes a:hover{background:var(--rojo);color:#fff}
+footer .ligas{display:grid;justify-items:start;align-content:center}
+footer .ligas a,footer .ligas button{padding:9px 0;color:#fff;background:none;border:0;font:600 17px Nunito,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;overflow-wrap:anywhere;text-align:left}
+footer :focus-visible{outline-color:#fff}
+</style>
+<footer>
+  <div><h2>Síguenos y ayúdanos a difundir</h2><p>Por Amor a Ellos Ags. Rescate y adopción en Aguascalientes, México.</p>
+    <div class="redes"><a href="https://www.facebook.com/AdopcionPerrosyGatosAgs/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M13.6 22v-8.2h2.8l.5-3.4h-3.3V8.2c0-1 .5-1.8 1.9-1.8H17V3.5S15.700 3.200 14.500 3.200c-2.700 0-4.400 1.600-4.400 4.500v2.700H7.100v3.400h3V22z"/></svg></a><a href="https://www.instagram.com/poramoraellos_ags1" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.500"/><circle cx="12" cy="12" r="4.200"/><circle cx="17.200" cy="6.800" r="1.200" fill="currentColor" stroke="none"/></svg></a></div></div>
+  <div class="ligas">
+    <a href="mailto:poramoraellosags.oficial@gmail.com">poramoraellosags.oficial@gmail.com</a>
+    <a href="https://tally.so/r/WJP1da" target="_blank" rel="noopener">Soy rescatista</a>
+    <button id="verAviso">Aviso de privacidad</button>
+  </div>
+</footer>
+</div>
+
+<style>
+dialog{border:0;padding:0;color:var(--tinta);background:var(--crema);border-radius:28px;width:min(980px,calc(100vw - 32px));max-height:min(760px,calc(100dvh - 32px));overflow:auto}
+dialog::backdrop{background:#6b1420b3}
+body:has(dialog[open]){overflow:hidden}
+.cerrar{position:absolute;z-index:2;top:14px;right:14px;width:46px;height:46px;border:2px solid var(--rojo);border-radius:50%;background:var(--crema);cursor:pointer;display:grid;place-items:center}
+.cerrar:hover,.mover button:hover{background:var(--rosita)}
+.ficha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.galeria{position:relative;background:var(--rosa);min-height:560px}
+.tira{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.tira img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center}
+.mover{position:absolute;bottom:16px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+.mover button{pointer-events:auto;width:46px;height:46px;border:2px solid var(--rojo);border-radius:50%;background:var(--crema);cursor:pointer;display:grid;place-items:center}
+.mover span{background:var(--crema);border-radius:99px;padding:4px 14px;font-weight:800;font-size:15px}
+.datos{padding:34px 32px 30px}
+.datos h2{font-size:44px;padding-right:52px;overflow-wrap:anywhere}
+.datos .res{font-weight:600;margin:6px 0 16px}
+.datos dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px;margin:20px 0 26px;padding:18px 0;border-block:2px solid #ecd9cb}
+.datos dt{color:var(--gris)}.datos dd{margin:0;font-weight:800}
+.acciones{display:grid;gap:6px;justify-items:stretch}
+.acciones .comp{display:block;text-align:center;padding:12px;font-weight:800}
+.aviso{padding:36px 32px;max-width:60ch}.aviso h2{font-size:32px;margin:0 50px 12px 0}
+@media(max-width:760px){.ficha{grid-template-columns:minmax(0,1fr)}.galeria{min-height:0;aspect-ratio:1}.datos{padding:26px 20px 24px}.datos h2{font-size:38px;padding:0}}
+</style>
+<dialog id="ficha" aria-labelledby="fNombre"></dialog>
+<dialog id="aviso" aria-labelledby="aTit"><button class="cerrar" aria-label="Cerrar" data-cerrar></button><div class="aviso"><h2 id="aTit">Aviso de privacidad</h2><p>Estamos preparando el texto definitivo. Se publicará aquí antes de abrir las solicitudes.</p></div></dialog>
+
+<script>
+{
+const SOLICITUD='https://tally.so/r/VpVD4y', SITIO='';
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const flecha=d=>`<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#a80f16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+const X=flecha('M3 3l12 12M15 3L3 15');
+document.querySelectorAll('[data-cerrar]').forEach(b=>b.innerHTML=X);
+const unir=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' y '+a.at(-1);
+const conviven=a=>{const c=a.convive.filter(x=>x!=='Por evaluar').map(x=>x.toLowerCase());return c.length?'Convive con '+unir(c):'Convivencia por evaluar'};
+const resumen=a=>[a.sexo,a.edad||a.etapa,a.talla&&'talla '+a.talla.toLowerCase()].filter(Boolean).join(', ');
+const enlace=a=>`${SOLICITUD}?adoptable_id=${encodeURIComponent(a.id)}&adoptable=${encodeURIComponent(a.nombre)}`;
+let todos=[],especie='';
+
+const pintar=()=>{
+  const f={talla:$('talla').value,etapa:$('etapa').value,conv:$('convive').value};
+  const base=todos.filter(a=>(!f.talla||a.talla===f.talla)&&(!f.etapa||a.etapa===f.etapa)&&(!f.conv||a.convive.includes(f.conv)));
+  const ver=base.filter(a=>!especie||a.especie===especie);
+  $('especies').innerHTML=[['','Todos'],['Perro','Perritos'],['Gato','Gatitos']].map(([v,t])=>`<button data-e="${v}" aria-pressed="${v===especie}">${t}</button>`).join('');
+  $('cuenta').textContent=ver.length===1?'1 animalito busca hogar.':ver.length+' animalitos buscan hogar.';
+  $('limpiar').hidden=!(especie||f.talla||f.etapa||f.conv);
+  $('lista').innerHTML=ver.map(a=>`<li><a href="#${esc(a.id.toLowerCase())}"><div class="foto"><img src="${esc(a.fotos[0])}" alt="Foto de ${esc(a.nombre)}" loading="lazy"></div><div class="correa"></div><h3 class="placa">${esc(a.nombre)}</h3><p>${esc(resumen(a))}</p><p class="conv">${esc(conviven(a))}</p></a></li>`).join('');
+  $('vacio').innerHTML=ver.length?'':todos.length?'<div class="vacio"><h3>Nadie coincide con esa búsqueda</h3><p>Prueba con otra talla o etapa, o envía una solicitud general y te avisamos.</p></div>':'<div class="vacio"><h3>Por ahora todos tienen hogar</h3><p>Envía una solicitud general y te contactamos cuando llegue alguien para ti.</p></div>';
+};
+
+const abrir=a=>{
+  const d=$('ficha'),n=a.fotos.length;
+  const filas=[['Edad',a.edad&&a.etapa?`${a.edad} (${a.etapa.toLowerCase()})`:a.edad||a.etapa],['Sexo',a.sexo],['Talla',a.talla],['Energía',a.energia],['Convive con',unir(a.convive.map((x,i)=>i?x.toLowerCase():x))],['Vacunas',unir(a.vacunas)||'Por confirmar'],['Esterilizado',a.esterilizado],['Desparasitado',a.desparasitado]];
+  d.innerHTML=`<button class="cerrar" aria-label="Cerrar ficha">${X}</button><div class="ficha"><div class="galeria"><div class="tira" tabindex="0" aria-label="Fotos de ${esc(a.nombre)}">${a.fotos.map((s,i)=>`<img src="${esc(s)}" alt="${esc(a.nombre)}, foto ${i+1} de ${n}">`).join('')}</div>${n>1?`<div class="mover"><button aria-label="Foto anterior" data-m="-1">${flecha('M11 3L5 9l6 6')}</button><span>1 de ${n}</span><button aria-label="Foto siguiente" data-m="1">${flecha('M7 3l6 6-6 6')}</button></div>`:''}</div><div class="datos"><h2 id="fNombre">${esc(a.nombre)}</h2><p class="res">${a.especie==='Gato'?(a.sexo==='Hembra'?'Gatita':'Gatito'):(a.sexo==='Hembra'?'Perrita':'Perrito')} en adopción, ${esc(a.id)}</p><p>${esc(a.descripcion)}</p><dl>${filas.filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl><div class="acciones"><a class="boton" target="_blank" rel="noopener" href="${esc(enlace(a))}">Quiero adoptar a ${esc(a.nombre)}</a><a class="comp" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(`${a.nombre} busca familia en Aguascalientes 🐾 ${SITIO?SITIO+a.id.toLowerCase()+'/':enlace(a)}`)}">Compartir por WhatsApp</a></div></div></div>`;
+  const t=d.querySelector('.tira'),ir=m=>{const i=Math.round(t.scrollLeft/t.clientWidth);t.scrollTo({left:((i+m+n)%n)*t.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+  t.onscroll=()=>{const s=d.querySelector('.mover span');if(s)s.textContent=Math.round(t.scrollLeft/t.clientWidth)+1+' de '+n};
+  d.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>ir(+b.dataset.m));
+  t.onkeydown=e=>{const m={ArrowLeft:-1,ArrowRight:1}[e.key];if(m){e.preventDefault();ir(m)}};
+  d.querySelector('.cerrar').onclick=()=>d.close();
+  if(!d.open)d.showModal();
+  d.scrollTop=0;
+};
+const ruta=()=>{const a=todos.find(x=>'#'+x.id.toLowerCase()===location.hash);if(a)abrir(a);else if($('ficha').open)$('ficha').close()};
+$('ficha').addEventListener('close',()=>{if(/^#paae-/.test(location.hash)){history.replaceState(null,'','#adoptables')}});
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+$('aviso').querySelector('.cerrar').onclick=()=>$('aviso').close();
+$('verAviso').onclick=()=>$('aviso').showModal();
+$('especies').onclick=e=>{const b=e.target.closest('button');if(b){especie=b.dataset.e;pintar();$('especies').querySelector(`[data-e="${especie}"]`).focus()}};
+['talla','etapa','convive'].forEach(i=>$(i).onchange=pintar);
+$('limpiar').onclick=()=>{especie='';['talla','etapa','convive'].forEach(i=>$(i).value='');pintar();$('talla').focus()};
+addEventListener('hashchange',ruta);
+
+fetch('adoptables.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+  todos=j;
+  pintar();ruta();
+}).catch(()=>{$('cuenta').textContent='No se pudo cargar el catálogo. Recarga la página para intentarlo de nuevo.'});
+}
+</script>
+</body>
+</html>
