@@ -220,7 +220,7 @@ $('especies').onclick=e=>{const b=e.target.closest('button');if(b){especie=b.dat
 $('limpiar').onclick=()=>{especie='';['talla','etapa','convive'].forEach(i=>$(i).value='');pintar();$('talla').focus()};
 addEventListener('hashchange',ruta);
 
-fetch('adoptables.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+fetch('adoptables.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
   todos=j;
   pintar();ruta();
 }).catch(()=>{$('cuenta').textContent='No se pudo cargar el catálogo. Recarga la página para intentarlo de nuevo.'});
